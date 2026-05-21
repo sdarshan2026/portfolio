@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Darshan.S, a Mechanical Engineering student bridging the gap between mechanical design, coding, Python, Flask, Blender 3D, and Generative AI.">
+    <meta name="keywords" content="Darshan.S, Portfolio, Mechanical Engineering, CAD, Blender, Python, Flask, Web Development, Generative AI">
+    <meta name="author" content="Darshan.S">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Darshan.S | Mechanical Engineering & Creative Tech Learner">
+    <meta property="og:description" content="Mechanical Engineering student combining CAD and Blender design with Python, web development, and AI skills.">
+    <meta property="og:image" content="">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <title>Darshan.S | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Orbs for Elegant Depth -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Custom Subtle Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-dot"></span>Darshan.S
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary nav-cta">Get In Touch</a>
+                <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-background-text">DARSHAN</div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge reveal">
+                        <span class="badge-dot"></span> Hey, I’m Darshan.S
+                    </div>
+                    <h1 class="hero-title reveal">
+                        Mechanical Engineering Student <br>
+                        <span class="text-gradient">& Creative Tech Learner</span>
+                    </h1>
+                    <p class="hero-subtitle reveal">
+                        Exploring Blender, CAD, Python, Flask, Web Development & Generative AI to design innovative digital and physical experiences.
+                    </p>
+                    <div class="hero-ctas reveal">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual-wrapper reveal">
+                    <div class="hero-portrait-frame">
+                        <div class="portrait-glow"></div>
+                        <!-- Beautiful geometric vector portrait representation -->
+                        <div class="portrait-art">
+                            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="circleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#2563eb" />
+                                        <stop offset="100%" stop-color="#3b82f6" />
+                                    </linearGradient>
+                                    <linearGradient id="accentGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#1d4ed8" />
+                                        <stop offset="100%" stop-color="#60a5fa" />
+                                    </linearGradient>
+                                    <pattern id="dotPattern" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+                                        <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.15)"/>
+                                    </pattern>
+                                </defs>
+                                
+                                <!-- Background circle with gradient -->
+                                <circle cx="100" cy="100" r="85" fill="url(#circleGrad)" fill-opacity="0.15" stroke="rgba(37, 99, 235, 0.3)" stroke-width="1.5" />
+                                <circle cx="100" cy="100" r="75" fill="url(#circleGrad)" fill-opacity="0.3" />
+                                
+                                <!-- Dot Matrix Grid Grid overlay -->
+                                <rect x="25" y="25" width="150" height="150" fill="url(#dotPattern)" clip-path="url(#circleClip)" />
+                                <clipPath id="circleClip">
+                                    <circle cx="100" cy="100" r="75" />
+                                </clipPath>
+
+                                <!-- Engineering/Drafting Circles & Lines -->
+                                <circle cx="100" cy="100" r="55" stroke="rgba(255,255,255,0.2)" stroke-dasharray="4 3" stroke-width="1" />
+                                <circle cx="100" cy="100" r="40" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                                <line x1="20" y1="100" x2="180" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                <line x1="100" y1="20" x2="100" y2="180" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+
+                                <!-- CAD Mechanical Style Geometry / AI nodes -->
+                                <path d="M 70,100 L 100,60 L 130,100 L 100,140 Z" stroke="rgba(96, 165, 250, 0.5)" stroke-width="1.5" />
+                                <circle cx="100" cy="60" r="4" fill="#60a5fa" />
+                                <circle cx="130" cy="100" r="4" fill="#60a5fa" />
+                                <circle cx="100" cy="140" r="4" fill="#60a5fa" />
+                                <circle cx="70" cy="100" r="4" fill="#60a5fa" />
+
+                                <!-- Monogram Initials with Modern Typography styling -->
+                                <g transform="translate(100, 107)">
+                                    <text text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="28" fill="#ffffff" letter-spacing="-1">DS</text>
+                                </g>
+                                
+                                <!-- Outer Accent Ring -->
+                                <circle cx="100" cy="100" r="74" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="120 40" transform="rotate(-45 100 100)" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Floating Tags around Hero Portrait -->
+                    <div class="floating-tag tag-blender" data-speed="1.2">
+                        <span class="tag-icon">⚡</span> Blender
+                    </div>
+                    <div class="floating-tag tag-cad" data-speed="-1.5">
+                        <span class="tag-icon">📐</span> CAD
+                    </div>
+                    <div class="floating-tag tag-python" data-speed="1.8">
+                        <span class="tag-icon">🐍</span> Python
+                    </div>
+                    <div class="floating-tag tag-flask" data-speed="-1.0">
+                        <span class="tag-icon">🧪</span> Flask
+                    </div>
+                    <div class="floating-tag tag-web" data-speed="1.4">
+                        <span class="tag-icon">💻</span> HTML/CSS
+                    </div>
+                    <div class="floating-tag tag-ai" data-speed="-1.6">
+                        <span class="tag-icon">🤖</span> GenAI
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About Section">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow"></span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="section-background-text">ABOUT</div>
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text-content reveal">
+                        <div class="section-tag">About Me</div>
+                        <h2 class="section-title">Bridging Physics <br>& <span class="text-gradient">Digital Design</span></h2>
+                        <p class="about-desc">
+                            I’m a Mechanical Engineering student passionate about combining engineering principles, 3D design, clean coding, and AI technologies. I enjoy learning creative tools and building elegant, functional digital experiences.
+                        </p>
+                        <p class="about-desc">
+                            My journey is driven by curiosity: how can physical engineering constraints inform software design, and how can cutting-edge AI and interactive web tech streamline engineering processes?
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">CAD</div>
+                                <div class="stat-label">Precision Modeling</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">3D</div>
+                                <div class="stat-label">Creative Blender Models</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">Code</div>
+                                <div class="stat-label">Python & Web Apps</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-visual reveal">
+                        <div class="about-cards-wrapper">
+                            <!-- Overlapping Professional Info Cards -->
+                            <div class="about-card card-top">
+                                <div class="about-card-icon">⚡</div>
+                                <h3 class="about-card-title">Creative Tech</h3>
+                                <p class="about-card-text">Building custom scripts in Blender, leveraging generative AI to rapidly prototype concepts and construct sleek, responsive web UI.</p>
+                            </div>
+                            <div class="about-card card-middle">
+                                <div class="about-card-icon">📐</div>
+                                <h3 class="about-card-title">Engineering Core</h3>
+                                <p class="about-card-text">Fusing structural mechanics and material logic with precise CAD systems to create functional mechanical designs.</p>
+                            </div>
+                            <div class="about-card card-bottom">
+                                <div class="about-card-icon">🤖</div>
+                                <h3 class="about-card-title">AI Integration</h3>
+                                <p class="about-card-text">Integrating LLM APIs and Generative AI pipelines into Flask apps to automate tasks and build next-gen intelligence layers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="section-background-text">SKILLS</div>
+            <div class="container">
+                <div class="skills-header reveal">
+                    <div class="section-tag">My Expertise</div>
+                    <h2 class="section-title text-center">Tech Stack & <span class="text-gradient">Tools</span></h2>
+                    <p class="section-subtitle text-center">
+                        A curated selection of technical engineering and software development capabilities.
+                    </p>
+                </div>
+
+                <div class="skills-grid reveal">
+                    <!-- Blender Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-.778.099-1.533.284-2.253" />
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Blender</h3>
+                        <p class="skill-desc">3D modeling, lighting setup, advanced rendering, texture mapping, and physics simulations.</p>
+                        <span class="skill-category">Creative 3D</span>
+                    </div>
+
+                    <!-- CAD Design Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 14.25l6-6M9 21V12h9v9m-9 0a3 3 0 01-3-3V5a3 3 0 013-3h9a3 3 0 013 3v13a3 3 0 01-3 3H9z" />
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">CAD Design</h3>
+                        <p class="skill-desc">2D drafting, 3D parametric part modeling, mechanical assemblies, and mechanical detailing.</p>
+                        <span class="skill-category">Mechanical</span>
+                    </div>
+
+                    <!-- Python Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Python</h3>
+                        <p class="skill-desc">Data processing scripts, process automation, mathematical modeling, and basic script utilities.</p>
+                        <span class="skill-category">Software</span>
+                    </div>
+
+                    <!-- Flask Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Flask</h3>
+                        <p class="skill-desc">Developing server endpoints, managing database templates, routing, and deploying Python web APIs.</p>
+                        <span class="skill-category">Backend</span>
+                    </div>
+
+                    <!-- HTML Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14.25 9.75L16.5 12l-2.25 2.25m-4.5 0L7.5 12l2.25-2.25M6 20.25h12A2.25 2.25 0 0020.25 18V6A2.25 2.25 0 0018 3.75H6A2.25 2.25 0 003.75 6v12A2.25 2.25 0 006 20.25z" />
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">HTML</h3>
+                        <p class="skill-desc">Structuring accessible layouts, utilizing modern semantic tags, and optimized search engine markup.</p>
+                        <span class="skill-category">Frontend</span>
+                    </div>
+
+                    <!-- CSS Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122A3 3 0 0020.47 12a3 3 0 00-3.07-3H14.5a3 3 0 01-3-3V4.039m-1.97 12.083A3 3 0 013 12c0-1.305.83-2.427 2-2.85V14.5" />
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">CSS</h3>
+                        <p class="skill-desc">Writing custom responsive styling grid systems, keyframe animations, glassmorphic UI, and flexbox.</p>
+                        <span class="skill-category">Frontend</span>
+                    </div>
+
+                    <!-- Generative AI Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 21l-.813-5.096L3 15l5.096-.813L9 9l.813 5.187L15 15l-5.187.904zM18 5.25L17.25 9 16.5 5.25 12.75 4.5l3.75-.75L17.25 0 18 3.75l3.75.75-3.75.75z" />
+                            </svg>
+                        </div>
+                        <h3 class="skill-name">Generative AI</h3>
+                        <p class="skill-desc">Prompt engineering, API integration, prototyping with LLMs, and building creative AI automation workflows.</p>
+                        <span class="skill-category">AI & Data</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="section-background-text">PROJECTS</div>
+            <div class="container">
+                <div class="projects-header reveal">
+                    <div class="section-tag">Portfolio Showcase</div>
+                    <h2 class="section-title text-center">Featured <span class="text-gradient">Projects</span></h2>
+                    <p class="section-subtitle text-center">
+                        Exploring the intersections of physical mechanisms, structural 3D designs, and functional software engineering.
+                    </p>
+                </div>
+
+                <div class="projects-grid reveal">
+                    <!-- Project 1: CAD Designs -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <div class="project-visual-placeholder">
+                                <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="200" height="120" fill="#1e293b" />
+                                    <!-- Dynamic Mechanical schematic design drawing -->
+                                    <line x1="10" y1="60" x2="190" y2="60" stroke="#3b82f6" stroke-width="0.5" stroke-dasharray="8 4" />
+                                    <circle cx="100" cy="60" r="30" stroke="#60a5fa" stroke-width="1.5" />
+                                    <circle cx="100" cy="60" r="10" stroke="#60a5fa" stroke-width="1" />
+                                    <circle cx="60" cy="60" r="15" stroke="#3b82f6" stroke-width="1" />
+                                    <circle cx="140" cy="60" r="15" stroke="#3b82f6" stroke-width="1" />
+                                    <path d="M 60,60 H 140" stroke="#60a5fa" stroke-width="1" />
+                                    <text x="100" y="110" fill="rgba(255,255,255,0.4)" font-size="8" text-anchor="middle" font-family="monospace">CAD_SCHEMATIC_V1.dwg</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Mechanical Engineering</span>
+                            <h3 class="project-title">Mechanical CAD Designs</h3>
+                            <p class="project-desc">
+                                A compilation of high-precision parametric mechanical assembly models, structural gears, and assembly tolerance schemes.
+                            </p>
+                            <div class="project-techs">
+                                <span class="tech-badge">SolidWorks</span>
+                                <span class="tech-badge">AutoCAD</span>
+                                <span class="tech-badge">GD&T</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Blender Models -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <div class="project-visual-placeholder">
+                                <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="200" height="120" fill="#0f172a" />
+                                    <!-- 3D Perspective Wireframe mesh design -->
+                                    <path d="M 100,20 L 150,50 L 100,80 L 50,50 Z" stroke="#3b82f6" stroke-width="1" />
+                                    <path d="M 100,80 L 150,110 L 100,110 L 50,110 Z" stroke="rgba(59, 130, 246, 0.4)" stroke-width="0.75" />
+                                    <line x1="100" y1="20" x2="100" y2="80" stroke="#60a5fa" stroke-width="1" />
+                                    <line x1="50" y1="50" x2="50" y2="110" stroke="rgba(59, 130, 246, 0.4)" stroke-width="0.75" />
+                                    <line x1="150" y1="50" x2="150" y2="110" stroke="rgba(59, 130, 246, 0.4)" stroke-width="0.75" />
+                                    <line x1="100" y1="80" x2="100" y2="110" stroke="#60a5fa" stroke-width="1.25" />
+                                    <text x="100" y="110" fill="rgba(255,255,255,0.4)" font-size="8" text-anchor="middle" font-family="monospace">MESH_RENDER.blend</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Creative 3D</span>
+                            <h3 class="project-title">Blender 3D Models</h3>
+                            <p class="project-desc">
+                                Creative low-poly assets, high-fidelity mechanical component visualizations, architectural layouts, and realistic metallic/glass texturing.
+                            </p>
+                            <div class="project-techs">
+                                <span class="tech-badge">Blender 3D</span>
+                                <span class="tech-badge">Cycles Engine</span>
+                                <span class="tech-badge">PBR Texturing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Python Automation Tools -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <div class="project-visual-placeholder">
+                                <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="200" height="120" fill="#111827" />
+                                    <!-- Python scripts automated flow representation -->
+                                    <rect x="20" y="20" width="160" height="80" rx="4" fill="#1e293b" stroke="rgba(255,255,255,0.05)" />
+                                    <text x="35" y="45" fill="#3b82f6" font-size="9" font-family="monospace" font-weight="bold">def automate_calc(df):</text>
+                                    <text x="50" y="60" fill="#94a3b8" font-size="8" font-family="monospace">result = df.groupby('stress').mean()</text>
+                                    <text x="50" y="75" fill="#10b981" font-size="8" font-family="monospace">return result.to_excel('output.xlsx')</text>
+                                    <text x="100" y="110" fill="rgba(255,255,255,0.4)" font-size="8" text-anchor="middle" font-family="monospace">stress_solver.py</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Software Development</span>
+                            <h3 class="project-title">Python Automation Tools</h3>
+                            <p class="project-desc">
+                                Scripting tools designed to automate tedious engineering stress calculations, parse massive data sets, and handle repetitive local files.
+                            </p>
+                            <div class="project-techs">
+                                <span class="tech-badge">Python 3</span>
+                                <span class="tech-badge">Pandas</span>
+                                <span class="tech-badge">OpenPyXL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Flask Web Apps -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <div class="project-visual-placeholder">
+                                <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="200" height="120" fill="#0f172a" />
+                                    <!-- Web layout mockups -->
+                                    <rect x="25" y="20" width="150" height="75" rx="3" fill="#1e293b" stroke="rgba(37,99,235,0.3)" />
+                                    <line x1="25" y1="35" x2="175" y2="35" stroke="rgba(255,255,255,0.08)" />
+                                    <circle cx="35" cy="27" r="2.5" fill="#3b82f6" />
+                                    <circle cx="45" cy="27" r="2.5" fill="rgba(255,255,255,0.2)" />
+                                    <circle cx="55" cy="27" r="2.5" fill="rgba(255,255,255,0.2)" />
+                                    <rect x="35" y="45" width="80" height="10" rx="2" fill="rgba(255,255,255,0.15)" />
+                                    <rect x="35" y="60" width="130" height="6" rx="1" fill="rgba(255,255,255,0.06)" />
+                                    <rect x="35" y="70" width="100" height="6" rx="1" fill="rgba(255,255,255,0.06)" />
+                                    <rect x="135" y="45" width="30" height="10" rx="2" fill="#2563eb" />
+                                    <text x="100" y="110" fill="rgba(255,255,255,0.4)" font-size="8" text-anchor="middle" font-family="monospace">localhost:5000</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Web Development</span>
+                            <h3 class="project-title">Flask Web Apps</h3>
+                            <p class="project-desc">
+                                Lightweight, dynamic web apps incorporating custom frontends, backends, SQL databases, and scientific computations.
+                            </p>
+                            <div class="project-techs">
+                                <span class="tech-badge">Flask</span>
+                                <span class="tech-badge">SQLite</span>
+                                <span class="tech-badge">Vanilla JS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: AI-Based Projects -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <div class="project-visual-placeholder">
+                                <svg viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="200" height="120" fill="#090d16" />
+                                    <!-- Neural Network design nodes representation -->
+                                    <circle cx="60" cy="40" r="5" fill="#3b82f6" />
+                                    <circle cx="60" cy="80" r="5" fill="#3b82f6" />
+                                    <circle cx="100" cy="30" r="5" fill="#60a5fa" />
+                                    <circle cx="100" cy="60" r="5" fill="#60a5fa" />
+                                    <circle cx="100" cy="90" r="5" fill="#60a5fa" />
+                                    <circle cx="140" cy="45" r="5" fill="#10b981" />
+                                    <circle cx="140" cy="75" r="5" fill="#10b981" />
+                                    
+                                    <line x1="60" y1="40" x2="100" y2="30" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                    <line x1="60" y1="40" x2="100" y2="60" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                    <line x1="60" y1="80" x2="100" y2="60" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                    <line x1="60" y1="80" x2="100" y2="90" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                    <line x1="100" y1="30" x2="140" y2="45" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                    <line x1="100" y1="60" x2="140" y2="45" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                    <line x1="100" y1="60" x2="140" y2="75" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                    <line x1="100" y1="90" x2="140" y2="75" stroke="rgba(255,255,255,0.15)" stroke-width="0.75" />
+                                    <text x="100" y="110" fill="rgba(255,255,255,0.4)" font-size="8" text-anchor="middle" font-family="monospace">api_agent.py</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Artificial Intelligence</span>
+                            <h3 class="project-title">AI-Based Projects</h3>
+                            <p class="project-desc">
+                                Intelligent software that hooks into Generative AI APIs to digest mechanical documents, draft specifications, or automate research tasks.
+                            </p>
+                            <div class="project-techs">
+                                <span class="tech-badge">LLM APIs</span>
+                                <span class="tech-badge">LangChain</span>
+                                <span class="tech-badge">Vector DB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-background-text">CONTACT</div>
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info-panel reveal">
+                        <div class="section-tag">Get in Touch</div>
+                        <h2 class="section-title">Let’s Start <br>Something <span class="text-gradient">Together</span></h2>
+                        <p class="contact-text">
+                            Whether you’re interested in mechanical designs, creative 3D visualizations, automation scripts, or simply want to chat about AI integrations — reach out!
+                        </p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <div class="method-title">Email Me</div>
+                                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=s.darshan2026@gmail.com" target="_blank" rel="noopener noreferrer" class="method-link">s.darshan2026@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <div class="method-title">Location</div>
+                                    <div class="method-link">Tamil Nadu, India</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel reveal">
+                        <form class="contact-form" id="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Alex Carter" required>
+                                    <span class="error-msg" id="name-error">Please enter your name</span>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" id="email" name="email" class="form-input" placeholder="e.g. alex@example.com" required>
+                                    <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Your Message</label>
+                                    <textarea id="message" name="message" rows="5" class="form-input form-textarea" placeholder="How can I help you?" required></textarea>
+                                    <span class="error-msg" id="message-error">Please type a message</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary submit-btn" id="submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <svg class="btn-spinner" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" stroke-dasharray="32 32"></circle>
+                                </svg>
+                            </button>
+                            
+                            <div class="form-feedback" id="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">Darshan.S</div>
+            <div class="footer-copy">
+                &copy; 2026. Designed & Developed by <span class="developer-highlight">Darshan.S</span>
+            </div>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/darshan-selvakumar-a334093b2" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                        <rect x="2" y="9" width="4" height="12"/>
+                        <circle cx="4" cy="4" r="2"/>
+                    </svg>
+                </a>
+                <a href="https://github.com/sdarshan2026" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- JS Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
